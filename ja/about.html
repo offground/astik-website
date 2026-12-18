@@ -52,6 +52,36 @@
             color: rgba(255,255,255,0.8);
         }
     </style>
+    <style>
+        .footer-legal {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            margin-bottom: 8px;
+        }
+        .legal-divider {
+            color: rgba(255,255,255,0.3);
+            font-size: 12px;
+        }
+        .footer-legal .footer-privacy {
+            color: rgba(255,255,255,0.5);
+            font-size: 12px;
+            text-decoration: none;
+        }
+        .footer-legal .footer-privacy:hover {
+            color: rgba(255,255,255,0.8);
+        }
+        @media (max-width: 768px) {
+            .footer-legal {
+                flex-direction: column;
+                gap: 4px;
+            }
+            .legal-divider {
+                display: none;
+            }
+        }
+    </style>
 </head>
 
 
@@ -288,6 +318,8 @@
 <div class="footer-bottom">
     <div class="footer-legal">
         <a href="/ja/privacy.html" class="footer-privacy">プライバシーポリシー</a>
+        <span class="legal-divider">|</span>
+        <a href="/verify.html" class="footer-privacy">資格証の真偽確認</a>
     </div>
     <p>&copy; <span id="footerYear">2024</span> ASTIK. Adventure Safety Technology Institute of Korea. All Rights Reserved.</p>
 </div>
