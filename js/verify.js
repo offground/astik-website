@@ -12,7 +12,7 @@
             id: '개인번호', name: '성명', count: '보유 자격', countUnit: '건',
             valid: '유효', expired: '유효기간 만료',
             regNo: '민간자격 등록번호', certNo: '자격증 발급번호', acquired: '취득일', period: '유효기간', official: null,
-            needDigits: '개인번호 10자리를 입력해 주세요. (예: 2610-344946)',
+            needDigits: '개인번호 10자리를 입력해 주세요. (예: 0000-000000)',
             loading: '조회 중입니다…',
             notFound: '입력하신 개인번호로 등록된 ASTIK 자격이 없습니다. 번호를 다시 확인해 주세요.',
             error: '조회 중 오류가 발생했어요. 잠시 후 다시 시도해 주세요.',
@@ -25,7 +25,7 @@
             id: 'ID-Number', name: 'Name', count: 'Certificates', countUnit: '',
             valid: 'Valid', expired: 'Expired',
             regNo: 'Registration No. (Korea)', certNo: 'Certificate No.', acquired: 'Date of issue', period: 'Period of validity', official: 'Official title (Korean)',
-            needDigits: 'Please enter the 10-digit ID-Number. (e.g. 2610-344946)',
+            needDigits: 'Please enter the 10-digit ID-Number. (e.g. 0000-000000)',
             loading: 'Checking…',
             notFound: 'No ASTIK certificate is registered under this ID-Number. Please check the number and try again.',
             error: 'Something went wrong. Please try again in a moment.',
@@ -38,7 +38,7 @@
             id: '個人番号', name: '氏名', count: '保有資格', countUnit: '件',
             valid: '有効', expired: '有効期限切れ',
             regNo: '民間資格登録番号', certNo: '資格証発行番号', acquired: '取得日', period: '有効期間', official: '正式名称（韓国語）',
-            needDigits: '個人番号（10桁）を入力してください。（例：2610-344946）',
+            needDigits: '個人番号（10桁）を入力してください。（例：0000-000000）',
             loading: '照会中です…',
             notFound: '入力された個人番号で登録されたASTIKの資格はありません。番号をもう一度ご確認ください。',
             error: '照会中にエラーが発生しました。しばらくしてから再度お試しください。',
@@ -170,7 +170,7 @@
         if (/verify\.html$/.test(a.getAttribute('href') || '')) keepId(a);
     });
 
-    // verify.html?id=2610-344946 처럼 링크(QR)로 들어오면 바로 조회
+    // verify.html?id=0000-000000 처럼 링크(QR)로 들어오면 바로 조회
     var m = location.search.match(/[?&]id=([\d-]{10,11})/);
     if (m) { input.value = m[1]; form.dispatchEvent(new Event('submit', { cancelable: true })); }
 })();
